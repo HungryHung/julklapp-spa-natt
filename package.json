@@ -1,0 +1,12 @@
+{
+  "name": "julklapp-spa-natt-pdf-mobile-warm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobil-PDF i warm-stil med bakgrund genererad via CSS och text: spa-natt",
+  "scripts": {
+    "generate": "node generate-pdf.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
